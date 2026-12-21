@@ -1,0 +1,19 @@
+t_s,event,class,conf,snapshot
+0.03,MUNCUL,person,0.92,snapshots/20261218_162436_0000.03_person.jpg
+0.03,MUNCUL,clock,0.62,snapshots/20261218_162436_0000.03_clock.jpg
+0.34,MUNCUL,bottle,0.35,snapshots/20261218_162436_0000.34_bottle.jpg
+2.93,MUNCUL,clock,0.34,snapshots/20261218_162436_0002.93_clock.jpg
+6.26,MUNCUL,clock,0.39,snapshots/20261218_162436_0006.26_clock.jpg
+8.13,MUNCUL,tie,0.57,snapshots/20261218_162436_0008.13_tie.jpg
+8.13,MUNCUL,orange,0.29,snapshots/20261218_162436_0008.13_orange.jpg
+8.19,MUNCUL,remote,0.33,snapshots/20261218_162436_0008.19_remote.jpg
+8.19,MUNCUL,skateboard,0.30,snapshots/20261218_162436_0008.19_skateboard.jpg
+9.60,MUNCUL,cell phone,0.26,snapshots/20261218_162436_0009.60_cell_phone.jpg
+9.66,BERHENTI,cell phone,0.29,snapshots/20261218_162436_0009.66_BERHENTI_cell_phone.jpg
+11.86,MUNCUL,donut,0.44,snapshots/20261218_162436_0011.86_donut.jpg
+12.72,MUNCUL,tie,0.50,snapshots/20261218_162436_0012.72_tie.jpg
+13.66,MUNCUL,cell phone,0.33,snapshots/20261218_162436_0013.66_cell_phone.jpg
+13.98,MUNCUL,clock,0.55,snapshots/20261218_162436_0013.98_clock.jpg
+16.78,MAJU,,,
+18.99,MUNCUL,clock,0.32,snapshots/20261218_162436_0018.99_clock.jpg
+28.18,MUNCUL,clock,0.41,snapshots/20261218_162436_0028.18_clock.jpg
